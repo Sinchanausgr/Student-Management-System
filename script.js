@@ -15,7 +15,7 @@ document.getElementById("studentForm").addEventListener("submit", function(event
     // Add student details to the row
     row.innerHTML = `
         <td>${name}</td>
-        <td>${usn}</td>
+        <td>${rollno}</td>
         <td>${email}</td>
         <td>${course}</td>
     `;
