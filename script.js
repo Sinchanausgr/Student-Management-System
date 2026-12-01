@@ -1,18 +1,31 @@
 
-function addStudent() {
+document.getElementById("studentForm").addEventListener("submit", function(event) {
 
+    event.preventDefault();
+
+    // Get student details
     let name = document.getElementById("studentName").value;
+    let usn = document.getElementById("studentUSN").value;
+    let email = document.getElementById("studentEmail").value;
+    let course = document.getElementById("studentCourse").value;
 
-    if (name === "") {
-        alert("Please enter student name");
-        return;
-    }
+    // Create a new table row
+    let row = document.createElement("tr");
 
-    let li = document.createElement("li");
+    // Add student details to the row
+    row.innerHTML = `
+        <td>${name}</td>
+        <td>${usn}</td>
+        <td>${email}</td>
+        <td>${course}</td>
+    `;
 
-    li.textContent = name;
+    // Display student details
+    document.getElementById("studentList").appendChild(row);
 
-    document.getElementById("studentList").appendChild(li);
+    // Clear the form
+    document.getElementById("studentForm").reset();
 
-    document.getElementById("studentName").value = "";
-}
+    alert("Student added successfully!");
+
+});

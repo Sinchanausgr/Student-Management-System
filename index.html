@@ -2,20 +2,50 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Student Management</title>
+    <title>Student Management System</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <h1>Student Management System</h1>
 
-    <input type="text" id="studentName"
-           placeholder="Enter student name">
+    <h2>Add Student</h2>
 
-    <button onclick="addStudent()">Add Student</button>
+    <form id="studentForm">
 
-    <ul id="studentList"></ul>
+        <input type="text" id="studentName"
+               placeholder="Enter student name" required>
+
+        <input type="text" id="studentUSN"
+               placeholder="Enter USN" required>
+
+        <input type="email" id="studentEmail"
+               placeholder="Enter email" required>
+
+        <input type="text" id="studentCourse"
+               placeholder="Enter course" required>
+
+        <button type="submit">Add Student</button>
+
+    </form>
+
+    <h2>Student List</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>USN</th>
+                <th>Email</th>
+                <th>Course</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentList">
+        </tbody>
+    </table>
 
     <script src="script.js"></script>
+
 </body>
 </html>
